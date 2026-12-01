@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T15:05:06.920556+00:00",
+  "fetched_at": "2026-12-01T06:27:08.672227+00:00",
   "source": "https://www.ayntec.com/pages/shipment-dashboard",
   "variants": [
     {
@@ -19,8 +19,8 @@
     },
     {
       "name": "Thor 🌈 Max",
-      "range": "3136xx – 3168xx",
-      "batch_date": "2026/11/21"
+      "range": "3181xx – 3264xx",
+      "batch_date": "2026/11/23"
     },
     {
       "name": "Thor 🟣 Pro",
@@ -29,8 +29,8 @@
     },
     {
       "name": "Thor 🟣 Max",
-      "range": "3026xx – 3140xx",
-      "batch_date": "2026/11/13"
+      "range": "3157xx – 3198xx",
+      "batch_date": "2026/11/23"
     },
     {
       "name": "Thor ⚫ Pro",
@@ -44,13 +44,13 @@
     },
     {
       "name": "Thor ⚫ Lite",
-      "range": "3007xx – 3297xx",
-      "batch_date": "2026/10/31"
+      "range": "3297xx – 3397xx",
+      "batch_date": "2026/11/23"
     },
     {
       "name": "Thor ⚫ Base",
-      "range": "3307xx – 3316xx",
-      "batch_date": "2026/11/05"
+      "range": "3316xx – 3376xx",
+      "batch_date": "2026/11/23"
     }
   ]
 }
